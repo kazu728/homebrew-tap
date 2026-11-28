@@ -1,7 +1,8 @@
-# Homebrwe-tap
+# homebrew-tap
 
 Third party Homebrew tap.
 
 ```sh
-brew install kazu728/tap/gcz
+brew install kazu728/tap/reauthfi
 ```
+
